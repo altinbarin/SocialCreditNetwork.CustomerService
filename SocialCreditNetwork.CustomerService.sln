@@ -1,0 +1,60 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SocialCreditNetwork.Business", "SocialCreditNetwork.Business\SocialCreditNetwork.Business.csproj", "{25CA65D4-4EE6-4E01-AB9C-61E6822D786A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SocialCreditNetwork.Data", "SocialCreditNetwork.Data\SocialCreditNetwork.Data.csproj", "{BE552EE3-FCE3-424E-BA81-452E25A16634}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SocialCreditNetwork.Entity", "SocialCreditNetwork.Entity\SocialCreditNetwork.Entity.csproj", "{F0D6C180-A2EF-48F2-AF04-B736B873611D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SocialCreditNetwork.API", "SocialCreditNetwork.API\SocialCreditNetwork.API.csproj", "{E17A4CA8-2716-4410-9C63-0727C25A4435}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{AA31054F-A740-484F-8311-8704A7367A78}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SocialCreditNetwork.API.Tests", "SocialCreditNetwork.API.Tests\SocialCreditNetwork.API.Tests.csproj", "{1D62AD0E-7E68-431D-BF50-4AD5854E9D02}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{25CA65D4-4EE6-4E01-AB9C-61E6822D786A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{25CA65D4-4EE6-4E01-AB9C-61E6822D786A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{25CA65D4-4EE6-4E01-AB9C-61E6822D786A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{25CA65D4-4EE6-4E01-AB9C-61E6822D786A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BE552EE3-FCE3-424E-BA81-452E25A16634}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE552EE3-FCE3-424E-BA81-452E25A16634}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE552EE3-FCE3-424E-BA81-452E25A16634}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE552EE3-FCE3-424E-BA81-452E25A16634}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F0D6C180-A2EF-48F2-AF04-B736B873611D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F0D6C180-A2EF-48F2-AF04-B736B873611D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F0D6C180-A2EF-48F2-AF04-B736B873611D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F0D6C180-A2EF-48F2-AF04-B736B873611D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E17A4CA8-2716-4410-9C63-0727C25A4435}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E17A4CA8-2716-4410-9C63-0727C25A4435}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E17A4CA8-2716-4410-9C63-0727C25A4435}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E17A4CA8-2716-4410-9C63-0727C25A4435}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1D62AD0E-7E68-431D-BF50-4AD5854E9D02}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D62AD0E-7E68-431D-BF50-4AD5854E9D02}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D62AD0E-7E68-431D-BF50-4AD5854E9D02}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D62AD0E-7E68-431D-BF50-4AD5854E9D02}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{25CA65D4-4EE6-4E01-AB9C-61E6822D786A} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{BE552EE3-FCE3-424E-BA81-452E25A16634} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{F0D6C180-A2EF-48F2-AF04-B736B873611D} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{E17A4CA8-2716-4410-9C63-0727C25A4435} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{1D62AD0E-7E68-431D-BF50-4AD5854E9D02} = {AA31054F-A740-484F-8311-8704A7367A78}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0AC34C9C-FA67-470C-BDE7-D2C559006F33}
+	EndGlobalSection
+EndGlobal
